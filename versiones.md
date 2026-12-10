@@ -12,6 +12,14 @@ Cada versión se documenta aquí con lo que trae, de la más reciente a la más 
 
 ---
 
+## 1.4.0 — 2026-12-10
+
+Decoración de Navidad (temporal) en los 4 portales web.
+
+- Nieve sutil y una serie de luces en la parte superior, también en el Login. No estorba los clics, queda debajo de los modales, no sale al imprimir y respeta "reducir movimiento" del dispositivo.
+- Componente nuevo `src/components/DecoracionNavidad.jsx`, idéntico en los 4 repos y montado en `src/main.jsx`.
+- **Para quitarla:** `NAVIDAD_ACTIVA = false` en ese archivo, en los 4 portales, y publicar.
+
 ## 1.3.1 — 2026-11-21
 
 Corrección: el pie de página se queda siempre abajo.
