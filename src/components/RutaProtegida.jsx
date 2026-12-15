@@ -10,7 +10,6 @@
 import { useEffect, useState } from "react";
 import { Navigate, Outlet } from "react-router-dom";
 import { supabase } from "../supabaseClient.js";
-import Footer from "./Footer.jsx";
 
 export default function RutaProtegida({ rol }) {
   const [estado, setEstado] = useState("cargando"); // cargando | autorizado | rechazado
@@ -38,18 +37,5 @@ export default function RutaProtegida({ rol }) {
 
   if (estado === "cargando") return null;
   if (estado === "rechazado") return <Navigate to="/" replace />;
-  // El Footer se monta aquí a propósito: este componente solo se renderiza
-  // una vez hay sesión válida, así que el Login (fuera de RutaProtegida)
-  // nunca lo ve.
-  // Contenedor de al menos el alto de la pantalla con el contenido en flex-1:
-  // en pantallas con poco contenido el pie se queda pegado abajo (antes
-  // quedaba flotando a media pantalla con espacio en blanco debajo).
-  return (
-    <div className="min-h-screen flex flex-col">
-      <div className="flex-1">
-        <Outlet />
-      </div>
-      <Footer />
-    </div>
-  );
+  return <Outlet />;
 }

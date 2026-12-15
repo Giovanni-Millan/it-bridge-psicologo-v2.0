@@ -12,6 +12,12 @@ Cada versión se documenta aquí con lo que trae, de la más reciente a la más 
 
 ---
 
+## 1.4.1 — 2026-12-15
+
+Se quita el pie de página ("Sistema Bridge · Creado por…") en los 4 portales web.
+
+- Eliminado `src/components/Footer.jsx` y su montaje en `RutaProtegida.jsx`.
+
 ## 1.4.0 — 2026-12-10
 
 Decoración de Navidad (temporal) en los 4 portales web.
